@@ -1,0 +1,43 @@
+i {
+  margin-left: 5px;
+}
+
+.hide {
+  display: none;
+}
+
+#container {
+  height: 80vh;
+  width: 80vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+  gap: 10px;
+}
+
+#game div {
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1 / 1;
+}
+
+body {
+  background-color: azure;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#game div.matched {
+  outline: 4px double blue;
+}
